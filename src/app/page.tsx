@@ -29,6 +29,7 @@ export default function Home() {
               alt="hero image"
               fill
               style={{ objectFit: "cover" }}
+              priority
             />
             <div className="absolute top-35 w-full md:top-4">
               <div className="absolute -left-1/20 h-28 w-40 rounded-full bg-[#227C6C] mix-blend-color-dodge blur-lg md:top-34 md:w-175 md:blur-3xl"></div>
