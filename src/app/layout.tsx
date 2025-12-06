@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist_Mono, Tomorrow } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "./components/providers/theme-provider";
 
@@ -9,9 +10,18 @@ const tomorrowSans = Tomorrow({
   weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const Tachyon = localFont({
+  variable: "--font-tachyon-sans",
+  src: [
+    {
+      path: "./fonts/tachyon/TachyonThin.woff2",
+      weight: "100",
+    },
+    {
+      path: "./fonts/tachyon/Tachyon.woff2",
+      weight: "400",
+    },
+  ],
 });
 
 export const metadata: Metadata = {
@@ -27,7 +37,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${tomorrowSans.variable} ${geistMono.variable} antialiased`}
+        className={` ${Tachyon.className} ${tomorrowSans.variable} antialiased`}
       >
         <ThemeProvider
           attribute="class"
