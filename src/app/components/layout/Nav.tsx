@@ -1,13 +1,12 @@
-import { Hamburger } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
 const Nav = () => {
   return (
-    <nav className="fixed z-50 flex w-full items-center justify-between px-2 py-4 md:h-27 md:px-20">
+    <nav className="fixed z-50 flex w-full items-center justify-between px-2 py-4 backdrop-blur-xs md:h-27 md:px-20">
       <Link href={"/"} className="visible">
         <div className="relative h-10 w-68 transition-all duration-150 hover:scale-102">
-          <Image src={"/Logo.png"} alt="brand logo" fill></Image>
+          <Image src={"./Logo.svg"} alt="brand logo" fill></Image>
         </div>
       </Link>
       <div className="flex gap-4">
@@ -17,7 +16,7 @@ const Nav = () => {
         </button>
         <button className="relative h-10 w-20 cursor-pointer bg-[url('/purple_btn_bg.svg')] bg-contain bg-center bg-no-repeat transition-all duration-150 hover:scale-105">
           <Image
-            src={"/list.svg"}
+            src={"./list.svg"}
             alt="icons"
             fill
             className="scale-[0.35]"

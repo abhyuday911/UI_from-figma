@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Nav from "./components/layout/Nav";
-import { Check, ChevronDown, Info, Upload } from "lucide-react";
-import { Input } from "@/components/ui/input";
+import { Check, ChevronDown, Info } from "lucide-react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -11,7 +10,6 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Button } from "@/components/ui/button";
-import { Label } from "@/components/ui/label";
 import {
   Tooltip,
   TooltipContent,
@@ -104,7 +102,7 @@ export default function Home() {
             results while ensuring a seamless user experience.
           </p>
         </div>
-        <div className="relative mt-18 w-full justify-between gap-1 px-4 py-4 md:flex md:aspect-[1.77] md:px-20">
+        <div className="relative mt-18 w-full justify-between gap-1 px-4 py-4 flex flex-col md:flex-row md:aspect-[1.77] md:px-20">
           <Image
             src={"/home/section2-bg.svg"}
             alt={"background image"}
