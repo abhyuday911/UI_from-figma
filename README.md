@@ -1,7 +1,7 @@
 # About The Project
  
 Figma File: https://www.figma.com/design/rPXQfimMZY7q9Ciu43Mouk/Good-Figma-to-Ui-Challenge?node-id=0-1&t=zP81Zsx3OzTwyNmN-1 <br/> <br/>
-Converted Webpage: https://www.ui-from-figma.vercel.app
+Converted Webpage: https://ui-from-figma.vercel.app
 
 <br/>
 
