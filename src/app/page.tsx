@@ -21,7 +21,7 @@ export default function Home() {
     <main className="bg-background-custom min-h-screen selection:bg-white/20">
       <header>
         <Nav />
-        <div className="relative flex h-screen w-screen flex-col overflow-x-clip">
+        <div className="relative flex h-screen  flex-col overflow-x-clip">
           <div className="h-27"></div>
           <div className="relative flex-1">
             <Image
@@ -92,7 +92,7 @@ export default function Home() {
           </p>
         </div>
       </header>
-      <section className="w-screen overflow-hidden pt-8 md:pt-34">
+      <section className="overflow-hidden pt-8 md:pt-34">
         <div className="flex flex-col gap-4 px-4 md:flex-row md:gap-28 md:px-20">
           <h3 className="text-2xl md:text-[40px]">
             HIGH ACCURACY PRODUCT, EASY TO USE.
